@@ -1,0 +1,318 @@
+{
+  "9536801d14c24c6dc762ef7a60bc541329a069765f8a96fe2e5e6714ece9e8b8": {
+    "file": "kiwi/26.2.pdf",
+    "transactions": 85
+  },
+  "671dee05f91d75f6564d3a7afdd2f432d3516bd608b51e3b786483c0168e8f04": {
+    "file": "kiwi/Document.pdf",
+    "transactions": 40
+  },
+  "9e240ba7b01a6c6f8a32f7dc73c0bdf3907ed952365d92485839fa31c55ad2f7": {
+    "file": "kiwi/26.1.pdf",
+    "transactions": 73
+  },
+  "5c3a19e4f6d67775f88480b9454a65b493a761968ac0056fe8c862e9849b7fd4": {
+    "file": "kiwi/25.10.pdf",
+    "transactions": 25
+  },
+  "519545302069fe767db7ff6d32767fc751fe974033b3d8abf13d7858b7481b41": {
+    "file": "kiwi/25.5.pdf",
+    "transactions": 14
+  },
+  "feed26b535ff80c8dba590388cf24376697b1badd1d6b10d39090e82c4893b8d": {
+    "file": "kiwi/25.4.pdf",
+    "transactions": 32
+  },
+  "b07d5d2aedf22be24ec6c52638c6fa3eb4a8a6c926b292618dccba779f71c7ed": {
+    "file": "kiwi/25.11.pdf",
+    "transactions": 52
+  },
+  "fff6ea384409d00705d3d0683a09b1d633e46ab62f201d75a8e5ee07975a0f02": {
+    "file": "kiwi/25.6.pdf",
+    "transactions": 19
+  },
+  "c3e0387618824b373ced3af0ed479e4bfd430a4900c50af1416c2024885426a8": {
+    "file": "kiwi/25.7.pdf",
+    "transactions": 11
+  },
+  "b5849c13f8ea9442dcbb675063e2002b474845a1407a3fe84e3bc266689b86d7": {
+    "file": "kiwi/25.12.pdf",
+    "transactions": 0
+  },
+  "81402c7d1b1b84cb5904a4e20fdb6a357c8d0c1d9cfb3ce6087bb44d23907ff9": {
+    "file": "kiwi/25.9.pdf",
+    "transactions": 13
+  },
+  "cc1ca869314501c82c6c1530461a0d247d916d331530ab9d462f62aaf9478ef8": {
+    "file": "kiwi/25.8.pdf",
+    "transactions": 10
+  },
+  "b07ff735cc7e86c2fdc291283280b409116b1ea583dc02f9fec2f693f908d720": {
+    "file": "bob/CC_STMT_00023051999M3367N01_931xxx_2601202625022026.PDF",
+    "transactions": 8
+  },
+  "017b787992812c48c74d4eacd1577202c9888bc7151aaa71dcaab6a51345795f": {
+    "file": "kotak_account/Kotak Bank Statement Jun 24 2023 to Mar 9 2026.pdf",
+    "transactions": 1385
+  },
+  "c19309a46cb3b57ae9d99a53d793110d4fcec43193d7a6e5292340a14e1bb5e9": {
+    "file": "hsbc/2025-10-22_Statement.pdf",
+    "transactions": 0
+  },
+  "51586d9e23bd822ee7c8b6c806cf76616af51fb7d19ebb102b6552efe049187c": {
+    "file": "hsbc/2025-04-22_Statement.pdf",
+    "transactions": 0
+  },
+  "c43621233e3d5e47eb22cc47aa7889ee7f5cfb8111509a8af1e58adf665fc5a9": {
+    "file": "hsbc/2025-11-22_Statement.pdf",
+    "transactions": 0
+  },
+  "ac0811e7a2e14f7181bd2d18c09e7519258d387948c5ce0943af0edcdbf106a0": {
+    "file": "hsbc/2025-05-22_Statement.pdf",
+    "transactions": 0
+  },
+  "e481bca932bbf6466ae8b8098d08db8322d1f94369f2618c42544e19e1bb970c": {
+    "file": "hsbc/2026-01-22_Statement.pdf",
+    "transactions": 0
+  },
+  "f25a6e39202908a1443e68ca68a9abb00e4fde377ef4880b035541b8dca52548": {
+    "file": "hsbc/2025-06-22_Statement.pdf",
+    "transactions": 0
+  },
+  "72480df4b349c2ecd6f4278b1c2a33e9f47da7efabe8dd34fe6ae013354b399a": {
+    "file": "hsbc/2025-12-22_Statement.pdf",
+    "transactions": 0
+  },
+  "80d8af79fc5f79d434c5336e527fd92cee45171c126d6447bac305fa42c6a980": {
+    "file": "hsbc/2025-09-22_Statement.pdf",
+    "transactions": 0
+  },
+  "8c4cd98793cd15936fa7979923f1b3bf8149f131dd76993c21946288908d2692": {
+    "file": "hsbc/2025-07-22_Statement.pdf",
+    "transactions": 0
+  },
+  "8ef2b81392fe5d5b413860e29def82a8183dba94d7f3f5abb7647067cdf831d9": {
+    "file": "hsbc/2025-08-22_Statement.pdf",
+    "transactions": 0
+  },
+  "4a50e15a4c352966a1c037c470bcdc0eb680ee01aa48b70d8ce5bf43b3020f84": {
+    "file": "hsbc/2025-03-22_Statement.pdf",
+    "transactions": 0
+  },
+  "21ccf108afaab237fe12a48ff7f33384d4344afd7dc9148f224c42a0d2ca08c5": {
+    "file": "hdfc_account/HDFC Bank Statement Sep 3 2026.pdf",
+    "transactions": 0
+  },
+  "904f7ef7caf4a07749893308d3f38886dbd801edb37ac0775e717c1ec37d6c62": {
+    "file": "hdfc_account/HDFC Bank Statement Sept 3 2026 (1).pdf",
+    "transactions": 0
+  },
+  "df2ecf5f3ab090a8e9c18efe82909c1dca8abccc79ea13fc3856c199e78a9565": {
+    "file": "hdfc_account/HDFC Bank Statement Sept 3 2026.pdf",
+    "transactions": 0
+  },
+  "d7865ea66d3d2e33013f3484dfec1c845d62bb7edfdf6d1e2f431e2a7f1663d7": {
+    "file": "hdfc_account/HDFC Bank Statement Sep 3 2026 (1).pdf",
+    "transactions": 0
+  },
+  "fa7d3d16ec936bc87a4c635838dd66ef1d038436d623144292c5a406a21142ff": {
+    "file": "sbi/SBI Card Statement Oct 21 2025.pdf",
+    "transactions": 25
+  },
+  "b69714b6d08c91a1d7f33755c375a08b08fdb09e6ba5b475d3b682ca2861072f": {
+    "file": "sbi/SBI Card Statement Dec 21 2025.pdf",
+    "transactions": 16
+  },
+  "3074b549c8418f59ab2039b76a58d6952356af5f2c1eda4a8aa7c828cfc77d4f": {
+    "file": "sbi/SBI Card Statement Jan 21 2026.pdf",
+    "transactions": 10
+  },
+  "161a57274945d42704f312df71c24fac299033a45ba59986a25227525a2f457b": {
+    "file": "sbi/SBI Card Statement July 2025.pdf",
+    "transactions": 11
+  },
+  "26252266e55ccc83a87e58d8c90cd08892ecf676bfda392a6e7ff7fe0214cd31": {
+    "file": "sbi/SBI Card Statement Jan 21 2025.pdf",
+    "transactions": 64
+  },
+  "ec513416c05d6c70b4f1292694deb429c4ea57b0830415fa7cb774a862a6ce8c": {
+    "file": "sbi/SBI Card Statement Jan 2025.pdf",
+    "transactions": 53
+  },
+  "0e557c79034accc5ef664fe54eac1899409afe65dc932f05a31d97b84b076a16": {
+    "file": "sbi/SBI Card Statement Feb 21 2026.pdf",
+    "transactions": 13
+  },
+  "b639089c6d4e9ac21f169660060519732a3466e638ba94d87599a1b274ef9005": {
+    "file": "sbi/SBI Card Statement Mar 21 2025.pdf",
+    "transactions": 9
+  },
+  "10f9dad9f27764ef716b3f3c7543e26c6ca6da5bd0e01139c9807ead435cb368": {
+    "file": "sbi/SBI Card Statement Feb 21 2025.pdf",
+    "transactions": 22
+  },
+  "c9f34f0fc800acf9541f0034c2f1124738ec501b653a5e0935e6992eb1889d57": {
+    "file": "sbi/SBI Card Statement Nov 21 2025.pdf",
+    "transactions": 31
+  },
+  "c97da80d810462772c1973b16e7d8c837e9158c7916cc18817e44ce675ae1301": {
+    "file": "sbi/SBI Card Statement Jun 21 2025.pdf",
+    "transactions": 17
+  },
+  "beaf7150895f1ce265d0c5fc11d8bcfeac37e2fc8b08acfee539d578633b048d": {
+    "file": "sbi/SBI Card Statement Apr 21 2025.pdf",
+    "transactions": 22
+  },
+  "f38f04e4cd4e46c7bdb0baacc5c7055d01fdca4ab37fd0c626e2d6547eef541c": {
+    "file": "sbi/SBI Card Statement May 21 2025.pdf",
+    "transactions": 20
+  },
+  "1063cb85d83d2e2d6f5186912ed34ed626de2fce84676bbeaed387b97e535d77": {
+    "file": "sbi/SBI Card Statement Aug 21 2025.pdf",
+    "transactions": 9
+  },
+  "518012fcab47e5efbba6202710f23444444e66169b2d89cddf8a26a74ba5d0ff": {
+    "file": "Regalia/26.1.pdf",
+    "transactions": 3
+  },
+  "6302cb4ac36f84a9c043d88b434c27829ade143abeb679594ca3d02c0967cb42": {
+    "file": "Regalia/24.6.pdf",
+    "transactions": 0
+  },
+  "f3b8c796320ba72c7c4b9a44b02bf175810167a9b406241a144854f00e7da497": {
+    "file": "Regalia/24.7.pdf",
+    "transactions": 0
+  },
+  "23caa89c050a1f6f7488d7a4d80d9400ce1bd407309f22ac11effc4b9053d00f": {
+    "file": "Regalia/24.5.pdf",
+    "transactions": 0
+  },
+  "f1b2647249a0456fb966ec0b911915f6b27b90709b7a0dce37c0dbd6e2d3da18": {
+    "file": "Regalia/24.4.pdf",
+    "transactions": 0
+  },
+  "57ab68ca149b399b65039664960733915a8d22d468b13b3897f159b52209c409": {
+    "file": "Regalia/25.3.pdf",
+    "transactions": 0
+  },
+  "a6e31b9ede938eef5c192b015cd5be9e96c3fdc68813c6eaa852e87236fcf876": {
+    "file": "Regalia/25.1.pdf",
+    "transactions": 0
+  },
+  "951a1b29c3ed812898d2b4d75539cc6b32142becb351d397a42b497bc81a7c21": {
+    "file": "Regalia/25.10.pdf",
+    "transactions": 3
+  },
+  "c6c8bce81d0f8f3ad72c57f7dcca2df0281bae4fe38ac71f5f08c7570b9d234e": {
+    "file": "Regalia/25.5.pdf",
+    "transactions": 0
+  },
+  "3664f87869cf9c819f75cc3a3224a92630fb47189a8bae3502d96511045cd381": {
+    "file": "Regalia/25.4.pdf",
+    "transactions": 0
+  },
+  "b547a6b8c09b928594f14c982039649b36286db4cc2ef1aa6db6eee5a696f4a1": {
+    "file": "Regalia/25.11.pdf",
+    "transactions": 7
+  },
+  "ec72d334d25d2223a58a01f7b68b86ab6fa87e09c1c215e4ffc82b0bc0d51fa3": {
+    "file": "Regalia/25.6.pdf",
+    "transactions": 0
+  },
+  "4a844bd07789a69fa9d32a0b03f12e46abc5d975f673c85d526a83dca4f2c903": {
+    "file": "Regalia/25.7.pdf",
+    "transactions": 0
+  },
+  "027dc94ef0a1253c86c8b89889967ba2b53336afdf10b2c9474df36f750e575b": {
+    "file": "Regalia/25.12.pdf",
+    "transactions": 3
+  },
+  "7ac7a2f6ff1a6be073dcaf2776d357be88d1c62c8464fff0d0adad5238f74386": {
+    "file": "Regalia/25.9.pdf",
+    "transactions": 1
+  },
+  "b8f2b344b27889df8d2b4f65e7682c0f89382e69619abcaade31508b899d22aa": {
+    "file": "Regalia/25.8.pdf",
+    "transactions": 0
+  },
+  "9447d33ddd008c1c1c49e07f3f8f027ddf5ce1587448f220798b158578b9840f": {
+    "file": "Regalia/24.9.pdf",
+    "transactions": 0
+  },
+  "d8226e03f6d30785cc6d9ae029872c6a4007242f124122e8493c6ed3a8f5dfac": {
+    "file": "Regalia/24.8.pdf",
+    "transactions": 0
+  },
+  "af1a7643cea967885f01fb279c28cffff2ba82984b4f8d9f7fa79fedac58d9d1": {
+    "file": "Regalia/24.12.pdf",
+    "transactions": 0
+  },
+  "e8c3aa7ec093b61bc5ef20032d8beb1f7657b71ca5af9026508a3e78d37c91eb": {
+    "file": "Regalia/24.11.pdf",
+    "transactions": 0
+  },
+  "dbf1304fa2a6ed30f52c51addc322122acb7dfd878463a7776883ff6073190c4": {
+    "file": "Regalia/24.10.pdf",
+    "transactions": 0
+  },
+  "415fd2260cfb1a63bfa2faf31103d0ee6d3d81593fbaff177080b863894dd17c": {
+    "file": "fi/Federal Bank Savings Account Statement Aug 2023 to Mar 2026.pdf",
+    "transactions": 922
+  },
+  "22730304722ef8b9d13aed590311c98ffeddfb85874aa2fd2cb95b531295f69d": {
+    "file": "onecard/418212_13799358_11_2025.pdf",
+    "transactions": 1
+  },
+  "a4cad300d78b62bf04999c6583b420fb71db12e1cbef67a60252b205b6131eeb": {
+    "file": "onecard/418212_6761755_06_2024.pdf",
+    "transactions": 8
+  },
+  "2dc7ace7fc6a38a5618c4cf30f83f496d6466554f34bc739855d429ae22feadb": {
+    "file": "onecard/418212_11313349_05_2025.pdf",
+    "transactions": 6
+  },
+  "4a0c26fbcf80ce0d8f7437229ca5804125bdf114c2f6616caf03b42451f23449": {
+    "file": "onecard/418212_9242889_12_2024.pdf",
+    "transactions": 9
+  },
+  "fc63256276c1ea30b8201aa9eab08079205d58c7b1fb16f6bbec84eafe650989": {
+    "file": "onecard/418212_8828989_11_2024.pdf",
+    "transactions": 3
+  },
+  "4c7609e71dfd7aacbfa090846cf7df91df626920f4b7e8ab1929e482bdd19800": {
+    "file": "onecard/418212_6348443_05_2024.pdf",
+    "transactions": 3
+  },
+  "9b86f0016a75d3a3151a6ec406bf3ddb6dc6a7c4bef0d0fda4e62b47c53e1582": {
+    "file": "onecard/418212_11727671_06_2025.pdf",
+    "transactions": 3
+  },
+  "81c284a6620a45250debc8dc87929b99f771989b8e63727cbdb158e465eabd58": {
+    "file": "onecard/418212_5522691_03_2024.pdf",
+    "transactions": 9
+  },
+  "dd6e04a875817a29e9f61d24240c416fe1662f5087e036e28cf0743dd8257dd6": {
+    "file": "onecard/418212_8001851_09_2024.pdf",
+    "transactions": 13
+  },
+  "6885b1bbf9554d9efc1c41897b915db047837834b2bc20fd9368ab48a4b5244d": {
+    "file": "onecard/418212_7588422_08_2024.pdf",
+    "transactions": 13
+  },
+  "4d368ff99fc392fa0b0545391672c436652c25fcce78e4d11f6c2a435f2c7c16": {
+    "file": "onecard/418212_14628084_01_2026.pdf",
+    "transactions": 0
+  },
+  "840e3e84be04685d9212780f957898da3ace1e5b94e0ed1b2d807d02ac25d38b": {
+    "file": "onecard/418212_8412883_10_2024.pdf",
+    "transactions": 4
+  },
+  "023e6cb762a99c74d37baa474e26ea935bac0d9d0d490bb31bbea2b841d94497": {
+    "file": "onecard/418212_7175169_07_2024.pdf",
+    "transactions": 13
+  },
+  "ff99cef4c4f8fdfcfb0aae47e86d74addf2f082f1a92b8589ff56d0944de5e5c": {
+    "file": "onecard/418212_5935246_04_2024.pdf",
+    "transactions": 20
+  }
+}

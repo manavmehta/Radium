@@ -1,0 +1,35 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+    content: [
+        "./index.html",
+        "./src/**/*.{js,ts,jsx,tsx}",
+    ],
+    theme: {
+        extend: {
+            colors: {
+                background: '#0B0E14',
+                surface: '#12161F',
+                'surface-lighter': '#1A1F2B',
+                accent: {
+                    primary: '#3B82F6',
+                    secondary: '#2DD4BF',
+                    purple: '#A855F7',
+                    pink: '#EC4899',
+                    orange: '#F97316',
+                },
+                text: {
+                    primary: '#FFFFFF',
+                    secondary: '#94A3B8',
+                    muted: '#64748B',
+                }
+            },
+            fontFamily: {
+                sans: ['Inter', 'sans-serif'],
+            },
+            boxShadow: {
+                'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.37)',
+            }
+        },
+    },
+    plugins: [],
+}

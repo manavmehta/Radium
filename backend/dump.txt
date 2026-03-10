@@ -1,0 +1,839 @@
+
+========================================
+FOLDER: kiwi
+FILE: 26.2.pdf
+PWD: None
+========================================
+--- PAGE 0 ---
+Credit Card Statement
+YES BANK KLICK
+Your Name & Address To update your contact details, please email scanned copy
+of duly filled form along with soft copy of your KYC
+document. Click Here to download the form.
+(cid:106)(cid:51)(cid:63)(cid:1)(cid:28)(cid:29)(cid:61)(cid:61)(cid:2)(cid:1)(cid:51)(cid:3)(cid:101)(cid:20)(cid:92)(cid:107)
+MANAV M 50 E 62 H 00 T 2 A 7286060010050023 Registered Mobile Number
+B520, PARIMALA SUNRIDGE
+VARTHUR ROAD, WHITEFIELD +9185XXXXXX44
+BANGALORE 560066
+Registered Email Id
+TMANAVMEXXX@XXXIL.COM
+Overview Statement Summary
+Statement for YES BANK Card Number 3561XXXXXXXX8065
+Previous Balance :
+Rs. 18,414.90 Dr
+Statement Period: Credit Limit:
+21/01/2026 To 20/02/2026 Rs. 3,45,000.00 Current Purchases / Cash Advance
+Available Credit Limit: & Other Charges :
+Statement Date : 20/02/2026 Rs. 3,33,442.87 Rs. 11,695.13 Dr
+Total Amount Due: Cash Limit: Points Earned : 0
+Rs. 11,557.13 Rs. 0.00
+Payment & Credits Received :
+Minimum Amount Due: Available Cash Limit: Rs. 18,552.90 Cr
+Rs. 231.14 Rs. 0.00
+Payment Due Date: 12/03/2026 YES ONLINE Other Mode
+(NetBanking)
+Your Reward Points Summary
+Points earned so far Points earned this month Points redeemed this month Points available for redemption
+88 0 0 88
+To redeem your Reward Points from a wide range of options, please visit https://creditrewardz.yes.bank.in
+Important information :
+Making only the minimum payment every month would result in the repayment stretching over months/years with consequential compounded interest payment on
+your outstanding balance.
+Presenting EMI facility through e-Statements. Simply click on the highlighted transactions to convert them into attractive EMI's.
+Statement Details
+Date Transaction Details Merchant Category Amount (Rs.)
+20/01/2026 UPI_SHAMBU PAN SHOP IND - Ref No: RT260210396001360000211 Miscellaneous Stores 68.00 Dr
+21/01/2026 UPI_ASHOK KUMAR YADAV O IND - Ref No: RT260210396000730000550 Professional Service 68.00 Dr
+21/01/2026 UPI_SHAMBU PAN SHOP IND - Ref No: RT260220409001280000723 Miscellaneous Stores 68.00 Dr
+22/01/2026 UPI_MANDAPATI SIMHAIAH IND - Ref No: RT260220409000500000310 Retail Outlet Services 18.00 Dr
+SMS "Help" space <CUSTID> YES TOUCH PhoneBanking Number:
+to +91 95522 20020 1800 103 1212 | 1800 103 6000 | 1860 210 1200 (For Mobile & Landlines in India)
+Email us at yestouchcc@yes.bank.in+91 22 5079 5101 (When calling from Outside India)
+CIN : L65190MH2003PLC143249
+Page 1 of 7
+--- PAGE 1 ---
+Credit Card Statement
+Date Transaction Details Merchant Category Amount (Rs.)
+22/01/2026 UPI_HUNGERBOX IND - Ref No: RT260220409000590000864 Miscellaneous Stores 89.00 Dr
+22/01/2026 UPI_SUMANTH N IND - Ref No: RT260220409000620000539 Miscellaneous Stores 30.00 Dr
+22/01/2026 UPI_MANDAPATI SIMHAIAH IND - Ref No: RT260220409000810000299 Retail Outlet Services 21.00 Dr
+22/01/2026 UPI_SHAMBU PAN SHOP IND - Ref No: RT260230422001030000152 Miscellaneous Stores 68.00 Dr
+22/01/2026 UPI_MR DEVESH GUPTA IND - Ref No: RT260230422001030000750 Miscellaneous Stores 50.00 Dr
+23/01/2026 UPI_SHAMBU PAN SHOP IND - Ref No: RT260230422000370000098 Miscellaneous Stores 69.00 Dr
+23/01/2026 UPI_AVENUE SUPERMARTS TD IND - Ref No: RT260230422000370000912 Retail Outlet Services 26.50 Dr
+23/01/2026 UPI_HUNGERBOX IND - Ref No: RT260230422000640000781 Miscellaneous Stores 50.00 Dr
+23/01/2026 UPI_MDP008 ORACLE OTH IND - Ref No: RT260230422000650000073 Miscellaneous Stores 32.00 Dr
+23/01/2026 UPI_HUNGERBOX IND - Ref No: RT260230422000660000831 Miscellaneous Stores 112.00 Dr
+24/01/2026 UPI_SHAMBHU YADAV IND - Ref No: RT260240393000620000302 Miscellaneous Stores 69.00 Dr
+25/01/2026 UPI_UDUPI GOKARANA CAF IND - Ref No: RT260260379001180000301 Miscellaneous Stores 135.00 Dr
+25/01/2026 UPI_SHAMBU PAN SHOP IND - Ref No: RT260260379001230000606 Miscellaneous Stores 68.00 Dr
+26/01/2026 UPI_ASHOK KUMAR YADAV O IND - Ref No: RT260270417001110000885 Professional Service 68.00 Dr
+UPI_DMART AVENUE SUPER AR IND - Ref No:
+26/01/2026 Retail Outlet Services 657.86 Dr
+RT260270417001180000770
+UPI_DMART AVENUE SUPER AR IND - Ref No:
+26/01/2026 Retail Outlet Services 17.00 Dr
+RT260270417001180000960
+27/01/2026 UPI_SHAMBU PAN SHOP IND - Ref No: RT260270417000760000242 Miscellaneous Stores 68.00 Dr
+28/01/2026 UPI_FORTIS HOSPITALS L MI IND - Ref No: RT260280411000150000156 Professional Service 1,500.00 Dr
+28/01/2026 UPI_D MART IND - Ref No: RT260290402001070000710 Retail Outlet Services 58.00 Dr
+29/01/2026 UPI_HUNGERBOX IND - Ref No: RT260290402000430000169 Miscellaneous Stores 35.00 Dr
+29/01/2026 UPI_MDP008 ORACLE OTH IND - Ref No: RT260290402000450000442 Miscellaneous Stores 60.00 Dr
+29/01/2026 UPI_MANDAPATI SIMHAIAH IND - Ref No: RT260290402000620000733 Retail Outlet Services 18.00 Dr
+30/01/2026 UPI_MANDAPATI SIMHAIAH IND - Ref No: RT260300400000740000585 Retail Outlet Services 18.00 Dr
+30/01/2026 UPI_JITU BHAI DAHIBARA IND - Ref No: RT260310395001180000842 Miscellaneous Stores 65.00 Dr
+30/01/2026 UPI_SHAMBHU YADAV IND - Ref No: RT260310395001210000966 Miscellaneous Stores 40.00 Dr
+31/01/2026 UPI_ROYAL ENFIELD RIDE RA IND - Ref No: RT260320374001320000642 Retail Outlet Services 2,000.00 Dr
+31/01/2026 UPI_PEPPERCORN VENTURE P IND - Ref No: RT260320374001470000300 Miscellaneous Stores 1,078.00 Dr
+31/01/2026 UPI_SUBRAMANI SENTHIL IND - Ref No: RT260320374001480000080 Miscellaneous Stores 37.00 Dr
+01/02/2026 PAYMENT RECEIVED BBPS - Ref No: 09999999980201005730838 18,414.90 Cr
+UPI Fuel Surcharge -639872245332-020126 - Ref No: Service Stations ( with or
+01/02/2026 1.65 Dr
+09999999980201023607885 without ancillary services)
+UPI Fuel Surcharge -639876165242-020126 - Ref No: Service Stations ( with or
+01/02/2026 0.12 Dr
+09999999980201023671881 without ancillary services)
+SMS "Help" space <CUSTID> YES TOUCH PhoneBanking Number:
+to +91 95522 20020 1800 103 1212 | 1800 103 6000 | 1860 210 1200 (For Mobile & Landlines in India)
+Email us at yestouchcc@yes.bank.in+91 22 5079 5101 (When calling from Outside India)
+CIN : L65190MH2003PLC143249
+Page 2 of 7
+
+========================================
+FOLDER: bob
+FILE: CC_STMT_00023051999M3367N01_931xxx_2601202625022026.PDF
+PWD: MANA2305
+========================================
+--- PAGE 0 ---
+25/02/2026 26 Jan, 2026 To 25 Feb, 2026
+Tax Invoice to:
+MR. MANAV MEHTA
+B520 PARIMALA SUNRIDGE VARTHUR ROAD
+SIDDAPURA WHITEFIELD BENGALURU XXXXXX********8931 2,00,000.00
+BENGALURU 560066
+Card : RUPAY BOB-RUPAY ETERNA
+State : KARNATAKA
+16/03/2026
+Place of Supply :
+284.13 13,682.38 DR
+GST No:
+2,00,000.00 1,86,317.62 80,000.00 80,000.00
+2.00 2.00 13,682.38 13,682.38
+0007934060000314468
+In case o f Cred it Bala nce d ue to e xcess p ayme nt, p lea se write to crm@ b obcard . co.in to request a refund.
+0 1669 0 1669
+*As per Existing Policy on Bonus Point, a minimum of 1000 bonus points are required for redemption.
+MANAV MEHTA(PRIMARY CARD-8931)
+09/01/2026 BBPS-PAYMENT INR 2.00 2.00 CR
+10/01/2026 F72171 Airport Lounge 356 INR 2.00 2.00 DR
+16/01/2026 R54433 TOGETHER COMPUTER INC 840 68 USD 5.00 462.75 DR
+16/01/2026 GST FEES INR 1.63 1.63 DR
+14/02/2026 F71689 SHILTON HOSPITALITY PR 356 696 INR 4,639.00 4,639.00 DR
+14/02/2026 F11837 SHILTON HOSPITALITY PR 356 294 INR 1,959.00 1,959.00 DR
+14/02/2026 F35994 SHILTON HOSPITALITY PR 356 196 INR 1,306.00 1,306.00 DR
+14/02/2026 F01588 SHILTON HOSPITALITY PR 356 233 INR 1,550.00 1,550.00 DR
+15/02/2026 F45176 Watsons 356 86 INR 571.00 571.00 DR
+15/02/2026 R24181 TORQ 0 3 SPORTS AND 356 96 INR 3,191.00 3,191.00 DR
+Please register your Mobile No. and Email ID via the BOBCARD mobile app or portal for regular alerts. Alternatively,
+for registration or any amendment in the contact details, Please mail us at crm@bobcard.co.in from your registered email ID
+Clickheretoknowmore
+ForQueries,PleaseCallOurHelplineNos.:18002090/1800-1210.
+Page 1 of 4
+--- PAGE 1 ---
+- - -
+XXXXXXX8 Primary 0 1669 0 0 1669 0 0 0
+For T&C & details on Fee/charges, please visit: https://bobcard.io/EasyEMI
+Attention!!
+Important Security Update for Your BOBCARD!
+As per RBI guidelines, effective December 1, 2024, your 16-digit credit card number has been automatically replaced with an account number in all
+reports submitted to Credit Information Companies (CICs). You can find your account number under the "Accounts Summary" section (e.g., Online Pay
+I.D. 000 7930 **** **** ****) of this monthly statement. This account number will now appear in your bureau reports instead of your credit card number.
+Thank you for choosing BOBCARD!
+GO DIGITAL to SELF-SERVICE your card seamlessly. Login Now to your online account
+NEW
+Set Domestic/International
+Card Blocking Reset your Card PIN Easy Payment Modes
+Card Limit
+Activate Auto-Debit for Raise a Query Redeem Reward Points Request an Add-on Card
+Card Payment
+Don't have an online account yet?
+Register in 2 simple steps: Sign Up
+Step 1: Visit www.bobcard.co.in
+Step 2: Provide your details as per screen instructions, verify OTP & click on 'Submit'
+Use your generated ‘Username’ and ‘Password’ to access your credit card account online.
+Page 2 of 4
+
+========================================
+FOLDER: kotak_account
+FILE: Kotak Bank Statement Jun 24 2023 to Mar 9 2026.pdf
+PWD: 739828396
+========================================
+--- PAGE 0 ---
+Account Statement
+24 Jun 2023 - 09 Mar 2026
+Manav Mehta Account No. 3948583383
+Account Type Savings
+CRN xxxxxx396
+Branch Bangalore - Whitefield
+Branch Phone Number 8197034005
+B520
+Parimala Sunridge Varthur Road
+Account Status Active
+Siddapura Whitefield
+Nominee Registered Yes
+Bengaluru - 560066
+Karnataka - India Currency INDIAN RUPEE
+MICR 560485024 IFSC Code KKBK0008042
+Savings Account Transactions
+# Date Description Chq/Ref. No. Withdrawal (Dr.) Deposit (Cr.) Balance
+- - Opening Balance - - - 0.00
+1 19 Jul 2023 UPI/ISHAN DAHIYA S /320042809796/UPI UPI-320080257291 298.00 298.00
+2 28 Jul 2023 EMPLOYEE SALARY FOR JUL'23 2,03,637.00 2,03,935.00
+3 22 Aug 2023 UPI/MANAV MEHTA/323497451088/Cleanup UPI-323458160431 4,228.67 2,08,163.67
+4 22 Aug 2023 UPI/MANAV MEHTA/323405261058/cleanup UPI-323465736690 410.37 2,08,574.04
+5 22 Aug 2023 UPI/YOGESH JAIN/323412930548/dinner UPI-323473201622 200.00 2,08,374.04
+6 22 Aug 2023 UPI/DIMPY JESWANI/323414035258/chair UPI-323474444642 2,500.00 2,05,874.04
+7 23 Aug 2023 UPI/OLACABS PVT UPI-323580251165 1.00 2,05,873.04
+LTD/323589049950/OLACABS
+8 23 Aug 2023 UPI/Sanju CR/323522191662/ube to lunch UPI-323583038074 813.00 2,05,060.04
+9 23 Aug 2023 UPI/PANCHAVATI FORT/323522317019/lumca UPI-323583162922 20.00 2,05,040.04
+10 24 Aug 2023 Upi_Cradj_U2_tdt_230823_323589049950_24 323589049950 1.00 2,05,041.04
+AUG2023_6C
+11 24 Aug 2023 UPI/S SREEKANTH RED/323665822585/UPI UPI-323625679596 10.00 2,05,031.04
+12 24 Aug 2023 UPI/ISHAN DAHIYA S /323671415029/dinner UPI-323631255179 190.00 2,04,841.04
+13 25 Aug 2023 UPI/MAHAJAN JAYDEEP/323728753893/NA UPI-323745745606 152.00 2,04,993.04
+14 26 Aug 2023 UPI/Bombay Kulfi B/323820624241/ice cream UPI-323880015225 148.00 2,04,845.04
+15 26 Aug 2023 UPI/Axis/360496304655/payment on CRED UPI-323886389109 45,698.00 1,59,147.04
+16 26 Aug 2023 UPI/Avighna Enterpr/323827951623/fuel UPI-323887289537 500.00 1,58,647.04
+17 28 Aug 2023 UPI/Ketto Online UPI-324044079915 2,100.00 1,56,547.04
+Ve/360646477665/OidORD169323717
+18 29 Aug 2023 UPI/FRESH MART FRUI/324112895955/lemon UPI-324172419483 5.00 1,56,542.04
+19 30 Aug 2023 EMPLOYEE SALARY FOR AUG'2023 1,82,169.00 3,38,711.04
+20 30 Aug 2023 UPI/MOHAMMED UPI-324298393006 1,400.00 3,37,311.04
+ZEESHA/324238881011/Table
+21 31 Aug 2023 UPI/NASIV LAL YADAV/324375189762/snacks UPI-324334340597 170.00 3,37,141.04
+22 02 Sep 2023 UPI/TASMIYA KHANUM/324520437211/Pay to UPI-324582498783 250.00 3,36,891.04
+BharatPe
+23 02 Sep 2023 UPI/SYED ISMAIL/324523123188/bike wash UPI-324585119145 100.00 3,36,791.04
+24 02 Sep 2023 UPI/VEETHAKOTI RAJA/324523602714/UPI UPI-324585605594 150.00 3,36,641.04
+25 03 Sep 2023 UPI/GetsimplRazorpa/324648704665/UPI UPI-324611004906 587.00 3,36,054.04
+Intent
+26 03 Sep 2023 UPI/SAQIB/324654435655/key duplication UPI-324616401400 200.00 3,35,854.04
+Statement Generated on 09 Mar 2026, 16:57 Page 1 of 41
+--- PAGE 1 ---
+Manav Mehta
+Account No.3948583383
+Account Statement24 Jun 2023 - 09 Mar 2026
+Savings Account Transactions
+# Date Description Chq/Ref. No. Withdrawal (Dr.) Deposit (Cr.) Balance
+27 04 Sep 2023 UPI/SANTHOSH A K/324781880009/UPI UPI-324744309864 42.00 3,35,812.04
+28 05 Sep 2023 UPI/Balkar Singh/361432082962/splitwise UPI-324893315015 8,985.00 3,44,797.04
+29 05 Sep 2023 UPI/ISHAN DAHIYA S /324828548212/spliwise UPI-324893378705 3,755.00 3,41,042.04
+30 05 Sep 2023 UPI/SAATVIK CHUGH/324828621641/spliwise UPI-324893452560 5,705.00 3,35,337.04
+31 05 Sep 2023 UPI/ISHAN DAHIYA S /324847355512/revert UPI-324893636986 1,125.00 3,36,462.04
+32 05 Sep 2023 UPI/ANAM SIDDIQUI/324848291715/UPI UPI-324894442599 870.00 3,37,332.04
+33 05 Sep 2023 UPI/Mr. KSHITIZ JA/324829669131/settle up UPI-324894528978 86.00 3,37,246.04
+34 06 Sep 2023 UPI/Balkar Singh/324939483093/Rent UPI-324905305650 14,000.00 3,23,246.04
+35 06 Sep 2023 UPI/Axis/324979293042/payment on CRED UPI-324915661232 95,000.00 2,28,246.04
+36 06 Sep 2023 UPI/MANAV MEHTA/361554320601/self UPI-324916782294 1,000.00 2,27,246.04
+transfer
+37 06 Sep 2023 UPI/MANAV MEHTA/361538275556/self UPI-324916810630 1,000.00 2,26,246.04
+transfer
+38 06 Sep 2023 UPI/MANAV MEHTA/324944947380/self UPI-324916828214 10,000.00 2,16,246.04
+transfer
+39 06 Sep 2023 UPI/SRI LAKSHMI HAR/324959674340/feeta UPI-324925896657 110.00 2,16,136.04
+40 06 Sep 2023 UPI/MANAV MEHTA/325002323714/Paid via UPI-325031907827 1,236.95 2,17,372.99
+CRED(Value Date: 07-09-2023)
+41 07 Sep 2023 UPI/AJAY KUMAR YADA/325092636058/UPI UPI-325059679287 20.00 2,17,352.99
+42 07 Sep 2023 UPI/Axis/325009406477/payment on CRED UPI-325061318159 6,000.00 2,11,352.99
+43 08 Sep 2023 UPI/GANGA JAIKISHAN/325116840040/UPI UPI-325184064503 20.00 2,11,332.99
+44 08 Sep 2023 UPI/Mr SURESH K S/325122889984/hircut UPI-325189998550 370.00 2,10,962.99
+beard
+45 08 Sep 2023 UPI/ISHAN DAHIYA S /325124961285/chicken UPI-325192388963 270.00 2,10,692.99
+46 09 Sep 2023 Recd:IMPS/325210013198/CASHFREE IMPS-325210028258 1.00 2,10,693.99
+P/KKBK/X6991/Sandb
+47 09 Sep 2023 UPI/RASHMI D V/325247175114/PUC UPI-325213982479 65.00 2,10,628.99
+48 09 Sep 2023 UPI/Balkar Singh/325248010646/Sept UPI-325214734590 2,000.00 2,08,628.99
+Maintenanc
+49 09 Sep 2023 UPI/MAYANK JINDAL/325294585197/UPI UPI-325223680375 2,622.00 2,11,250.99
+50 09 Sep 2023 UPI/Axis/361802862032/payment on CRED UPI-325223711365 2,622.00 2,08,628.99
+51 09 Sep 2023 Recd:IMPS/325300359163/TAPITS IMPS-325300023934 1.00 2,08,629.99
+TEC/KKBK/X8888/coind(Value Date: 10-09-
+2023)
+52 11 Sep 2023 UPI/YOGESH JAIN/325489692277/lunch UPI-325469094220 460.00 2,08,169.99
+53 11 Sep 2023 UPI/EXPORT REJECTED/325490004466/Pay To UPI-325469422560 560.00 2,07,609.99
+EXPORT R
+54 11 Sep 2023 UPI/VIJAY THAPA/325406359462/dahiya UPI-325485721929 204.00 2,07,405.99
+chappal
+55 13 Sep 2023 UPI/MANAV MEHTA/362217177574/Paid via UPI-325643324531 100.00 2,07,505.99
+CRED
+56 13 Sep 2023 UPI/Axis/362294117465/payment on CRED UPI-325651961099 2,000.00 2,05,505.99
+57 15 Sep 2023 UPI/Axis/362520727743/payment on UPI-325915870697 2,000.00 2,03,505.99
+CRED(Value Date: 16-09-2023)
+58 15 Sep 2023 UPI/MANAV UPI-325915932425 50,000.00 1,53,505.99
+MEHTA/325997704724/transfer(Value Date:
+16-09-2023)
+59 15 Sep 2023 UPI/MANAV MEHTA/325951369063/Paid via UPI-325915973733 50,000.00 1,03,505.99
+CRED a(Value Date: 16-09-2023)
+60 17 Sep 2023 UPI/SHAKIB PASHA/326048562514/polish and UPI-326062825655 500.00 1,03,005.99
+rub
+61 17 Sep 2023 UPI/MUHAMMED SADIK/362625952211/mnm UPI-326066426094 80.00 1,02,925.99
+62 17 Sep 2023 UPI/Pranati Desai/362661677046/cover UPI-326066563138 1,500.00 1,01,425.99
+63 17 Sep 2023 UPI/MUHAMMED SADIK/326062488654/chocs UPI-326071297285 195.00 1,01,230.99
+64 18 Sep 2023 UPI/Apple UPI-326186763257 29.00 1,01,201.99
+Services/326150010365/MandateRequest
+65 18 Sep 2023 UPI/Axis/326109408118/payment on CRED UPI-326190501844 5,314.00 95,887.99
+Statement Generated on 09 Mar 2026, 16:57 Page 2 of 41
+
+========================================
+FOLDER: hsbc
+FILE: 2025-10-22_Statement.pdf
+PWD: None
+========================================
+--- PAGE 0 ---
+[Empty/Unextractable]
+--- PAGE 1 ---
+[Empty/Unextractable]
+
+========================================
+FOLDER: hdfc_account
+FILE: HDFC Bank Statement Sep 3 2026.pdf
+PWD: 141557049
+========================================
+--- PAGE 0 ---
+PageNo.:1 Statementofaccount
+AccountBranch : KARNAL-HARYANA
+Address : SCO778-779
+OPPOSITEMAHABIRDALHOSPITAL
+KUNJPURAROAD
+City : KARNAL
+MR MANAVMEHTA
+State : HARYANA
+B520PARIMALASUNRIDGEVARTHURROAD Phoneno. : 18002600/18001600
+SIDDAPURAWHITEFIELDD-MART ODLimit : 0 Currency:INR
+Email : TMANAVMEHTA@GMAIL.COM
+.
+CustID : 141557049
+BENGALURU560066 AccountNo : 50100367924557 PreferredCustomer
+KARNATAKA A/COpenDate : 11/11/2020
+AccountStatus : Regular
+JOINTHOLDERS: RTGS/NEFTIFSC: HDFC0000195 MICR:132240102
+BranchCode : 195
+AccountType : SAVINGSA/C-RESIDENT(100)
+Nomination: Registered
+StatementFrom : 01/07/2022 To : 31/03/2023
+Date Narration Chq./Ref.No. ValueDt WithdrawalAmt. DepositAmt. ClosingBalance
+02/07/22 UPIRET-20220630-218173149641 000000000000000 02/07/22 20.00 7,303.10
+21/07/22 NWD-652166XXXXXX7134-MW007301-KARNAL 0000220213026678 21/07/22 200.00 7,103.10
+21/07/22 UPI-MEDLINEHOSPITAL-PAYTMQR281005050101 0000220297391137 21/07/22 300.00 6,803.10
+1HUZWTJKPMOB@PAYTM-PYTM0123456-220297391
+137-ORTHO
+24/07/22 UPI-MANAV 0000220561155587 24/07/22 4,000.00 10,803.10
+MEHTA-TMANAVMEHTA@OKSBI-SBIN0
+000665-220561155587-UPI
+25/07/22 UPI-MRSONU 0000220675459504 25/07/22 27.00 10,776.10
+MAHTA-SONUKUMAR8347SONU@OKAX
+IS-IDIB000I016-220675459504-UPI
+29/07/22 A2AINT01-LAMBDATESTINDIAPRIVATELIMITE 0000000237858865 29/07/22 47,171.00 57,947.10
+D-SALARY-SALFORJULY2022
+29/07/22 A2AINT01-LAMBDATESTINDIAPRIVATELIMITE 0000000237858888 29/07/22 31,452.00 89,399.10
+D-SALARY-FEEFORJULY2022
+30/07/22 UPI-RAZORPAYZOMATO-ZOMATOINDIA@ICICI-ICI 0000221167871595 30/07/22 536.40 88,862.70
+C0DC0099-221167871595-ZOMATOONLINEORDER
+30/07/22 UPI-SAHIL 0000221171631943 30/07/22 8,500.00 80,362.70
+BANSAL-SAHILBANSAL.121212@OKHD
+FCBANK-HDFC0002649-221171631943-TOKENMO
+NEY
+30/07/22 POS652166XXXXXX7134REDTAPESHOES 0000000000000385 30/07/22 709.00 79,653.70
+30/07/22 POS652166XXXXXX7134ZUDIOAUNITOF 0000000000001020 30/07/22 149.00 79,504.70
+30/07/22 UPI-MANJUSHRIVASTAVAJT-9122345948@IBL- 0000221175800919 30/07/22 1,500.00 78,004.70
+ICIC0004015-221175800919-POLICEVERIFICA
+TIO
+30/07/22 UPI-ZOMATO 0000221179597693 30/07/22 133.18 77,871.52
+LTD-ZOMATO-ORDER@PAYTM-PYTM01
+23456-221179597693-ZOMATOPAYMENT
+01/08/22 UPI-MANJUSHRIVASTAVAJT-9122345948@IBL- 0000221303968447 01/08/22 7,760.00 70,111.52
+HDFCBANKLIMITED
+*Closingbalanceincludesfundsearmarkedforholdandunclearedfunds
+Contentsofthisstatementwillbeconsideredcorrectifnoerrorisreportedwithin30daysofreceiptofstatement.TheaddressonthisstatementisthatonrecordwiththeBankasatthedayofrequesting
+thisstatement.
+StateaccountbranchGSTN:06AAACH2702H1Z4
+HDFCBankGSTINnumberdetailsareavailableathttps://www.hdfcbank.com/personal/making-payments/online-tax-payment/goods-and-service-tax.
+RegisteredOfficeAddress:HDFCBankHouse,SenapatiBapatMarg,LowerParel,Mumbai400013
+--- PAGE 1 ---
+PageNo.:2 Statementofaccount
+AccountBranch : KARNAL-HARYANA
+Address : SCO778-779
+OPPOSITEMAHABIRDALHOSPITAL
+KUNJPURAROAD
+City : KARNAL
+MR MANAVMEHTA
+State : HARYANA
+B520PARIMALASUNRIDGEVARTHURROAD Phoneno. : 18002600/18001600
+SIDDAPURAWHITEFIELDD-MART ODLimit : 0 Currency:INR
+Email : TMANAVMEHTA@GMAIL.COM
+.
+CustID : 141557049
+BENGALURU560066 AccountNo : 50100367924557 PreferredCustomer
+KARNATAKA A/COpenDate : 11/11/2020
+AccountStatus : Regular
+JOINTHOLDERS: RTGS/NEFTIFSC: HDFC0000195 MICR:132240102
+BranchCode : 195
+AccountType : SAVINGSA/C-RESIDENT(100)
+Nomination: Registered
+StatementFrom : 01/07/2022 To : 31/03/2023
+ICIC0004015-221303968447-RENTAGREEMENT
+01/08/22 UPI-SWIGGY-UPISWIGGY@ICICI-ICIC0DC0099-2 0000221313266632 01/08/22 181.00 69,930.52
+21313266632-UPI
+01/08/22 UPI-RINKI 0000221323570730 01/08/22 5,000.00 64,930.52
+PANDEY-PANDEYSAKETK67@OKAXIS-
+UBIN0569771-221323570730-BROKERAGEPART
+02/08/22 UPI-JIOFIBER-JIOFIBER@YESBANK-YESB000024 0000221424459573 01/08/22 824.82 64,105.70
+8-221424459573-JIO20TB00001VJ7T70
+02/08/22 UPI-MYNTRA-MYNTRA.PAYU@HDFCBANK-HDFC0000 0000221424792073 02/08/22 563.00 63,542.70
+499-221424792073-UPI
+02/08/22 UPI-SWIGGY-UPISWIGGY@ICICI-ICIC0DC0099-2 0000221431144433 02/08/22 225.00 63,317.70
+21431144433-UPI
+02/08/22 UPI-URBANMARKET-PAYTMQR2810050501011481 0000221443678187 02/08/22 214.00 63,103.70
+7KEZ0M19@PAYTM-PYTM0123456-221443678187-
+UPI
+02/08/22 UPI-SWIGGY-UPISWIGGY@ICICI-ICIC0DC0099-2 0000221445697723 02/08/22 120.00 62,983.70
+21445697723-UPI
+03/08/22 UPI-SWIGGY-SWIGGYSTORES@ICICI-ICIC0DC009 0000221556456310 03/08/22 107.00 62,876.70
+9-221556456310-UPI
+03/08/22 UPI-URBANMARKET-PAYTMQR2810050501011481 0000221557607946 03/08/22 40.00 62,836.70
+7KEZ0M19@PAYTM-PYTM0123456-221557607946-
+UPI
+03/08/22 UPI-RAJKUMARGUPTA-PAYTMQR2810050501011 0000221557917430 03/08/22 1,800.00 61,036.70
+2SC4WKUDCUR@PAYTM-PYTM0123456-2215579174
+30-MITHAI
+03/08/22 UPI-SWIGGY-SWIGGYSTORES@ICICI-ICIC0DC009 0000221563644754 03/08/22 113.00 60,923.70
+9-221563644754-UPI
+04/08/22 UPI-MR RAVINDRA NATH-BHARATPE.90058330 0000221677662503 04/08/22 76.00 60,847.70
+540@FBPE-FDRL0001382-221677662503-PAYTO
+BHARATPEME
+04/08/22 UPI-SAMSHERTEASTALL-PAYTMQR2810050501 0000221677718544 04/08/22 110.00 60,737.70
+011AJOQ0T61YZ0@PAYTM-PYTM0123456-2216777
+HDFCBANKLIMITED
+*Closingbalanceincludesfundsearmarkedforholdandunclearedfunds
+Contentsofthisstatementwillbeconsideredcorrectifnoerrorisreportedwithin30daysofreceiptofstatement.TheaddressonthisstatementisthatonrecordwiththeBankasatthedayofrequesting
+thisstatement.
+StateaccountbranchGSTN:06AAACH2702H1Z4
+HDFCBankGSTINnumberdetailsareavailableathttps://www.hdfcbank.com/personal/making-payments/online-tax-payment/goods-and-service-tax.
+RegisteredOfficeAddress:HDFCBankHouse,SenapatiBapatMarg,LowerParel,Mumbai400013
+
+========================================
+FOLDER: sbi
+FILE: SBI Card Statement Oct 21 2025.pdf
+PWD: None
+========================================
+--- PAGE 0 ---
+GSTIN of SBI Card : 06AAECS5981K1ZV Stmt/Debit Note/Credit Note/Tax Invoice (DUPLICATE FOR SUPPLIER)
+MANAV MEHTA Credit Card Number
+XXXX XXXX XXXX XX03
+*Total Amount Due ( ` )
+24,048.00
+PLACE OF SUPPLY : KTK/29/KARNATAKA
+**Minimum Amount Due ( ` )
+STMT No. : A25102019833
+CKYC No. : 40099722986700 481.00
+Pay Now
+Credit Limit( ` ) (including cash) Cash Limit ( ` )(as part of credit limit) Statement Date
+4,02,000.00 1,16,580.00 21 Oct 2025
+Available Credit Limit ( ` ) Available Cash Limit ( ` ) Payment Due Date
+3,77,951.51 1,16,580.00 10 Nov 2025
+ACCOUNT SUMMARY
+Additions
+Payments,
+Previous Balance Reversals & other Purchases & Other Fee, Taxes & Total Outstanding
+( ` ) Credits ( ` ) Debits ( ` ) Interest Charges( ` ) ( ` )
+83,748.28 88,944.68 29,244.89 0.00 24,048.00
+CARD CASHBACK SUMMARY FOR THIS STATEMENT
+CASHBACK
+Amount Card Cashback will be posted to your SBI Card Account within two working days after
+statement Date. T&C Apply
+1397
+Date Transaction Details Amount ( ` )
+for Statement Period: 22 Sep 25 to 21 Oct 25
+21 Sep 25 CARD CASHBACK CREDIT 4,183.00 C
+08 Oct 25 PAYMENT RECEIVED 000DP015281163523DQie9q 83,748.00 C
+TRANSACTIONS FOR MANAV MEHTA
+21 Sep 25 Swiggy Limited Bengaluru IN 130.00 D
+21 Sep 25 AMAZONIN GURGAON IN 149.00 D
+21 Sep 25 AMAZONIN GURGAON IN 166.00 D
+21 Sep 25 AMAZON PAY INDIA PRIVA Bangalore IN 2,487.00 D
+22 Sep 25 BISTRO GURGAON IN 264.00 D
+22 Sep 25 EATCLUB BRANDS PRIVATE Bangalore IN 156.00 D
+22 Sep 25 ZEPTO MARKETPLACE PRIV Bangalore IN 139.54 D
+22 Sep 25 Myntra Designs Pvt Ltd BANGALORE IN 1,066.00 D
+22 Sep 25 AMAZON PAY INDIA PRIVA Bangalore IN 275.55 C
+24 Sep 25 AMAZONIN GURGAON IN 152.00 D
+24 Sep 25 BISTRO GURGAON IN 165.00 D
+29 Sep 25 AMAZON PAY INDIA PRIVA Bangalore IN 284.55 C
+02 Oct 25 Myntra Designs Pvt Ltd BANGALORE IN 1,251.00 D
+02 Oct 25 RELIANCEJIO MUMBAI IN 195.00 D
+03 Oct 25 Uniqlo India Private L Gurgaon IN (Pay in EMIs) 4,380.00 D
+03 Oct 25 AMAZON BANGALORE IN (Pay in EMIs) 12,811.00 D
+03 Oct 25 AMAZONIN GURGAON IN 203.99 D
+04 Oct 25 AMAZON PAY INDIA PRIVA Bangalore IN 1,041.41 D
+04 Oct 25 BLINKIST BERLIN DE 897.00 D
+05 Oct 25 AMAZON PAY INDIA PRIVA WWW.AMAZON.IN IN 1,419.26 D
+06 Oct 25 AMAZON PAY INDIA PRIVA WWW.AMAZON.IN IN 195.58 C
+06 Oct 25 AMAZON PAY INDIA PRIVA Bangalore IN 258.00 C
+13 Oct 25 Apollo Pharmacies Ltd Chennai IN 1,171.69 D
+13 Oct 25 FORTIS HOSPITALS LIMIT Noida IN 1,000.00 D
+Transactions highlighted in grey color, if any, do not form part of Purchases & Other Debits; #Transactions fully/partially converted to Flexipay/Encash/Merchant EMI.
+C=Credit ; D=Debit; EN=Encash; FP=Flexipay; EMD=Easy Money Draft; BT=Balance Transfer; M=Monthly Installments; TAD=Total Amount Due; T=Temporary Credit.
+Important Messages
+*Total Amount Due (TAD) needs to be paid by payment due date to avoid levy of finance charges on new transactions done after the statement date.The difference,if any, between the Total Amount
+Due and the Total Outstanding is the balance on the Flexipay/Encash/Installments as applicable.** To keep your credit card in good standing,you have the option of paying atleast the minimum
+amount due on or before the due date.The Minimum Amount Due includes the EMI on Flexipay/Encash/Installment amounts & 100% of all applicable taxes.Content of this statement will be considered
+correct if no error is reported within 20 days.Subject to meeting the eligible spend amount,the Annual Fee reversal will reflect in your SBI Card account within 10 days of the fee being levied.
+--- PAGE 1 ---
+SAVINGS AND BENEFITS SECTION
+For this statement For this year From the card issue date
+Offer Cashback ( ` )# 0.00 0.00 0.00
+Petrol Surcharge Waiver( ` )# 0.00 0.00 0.00
+Card Cashback ( ` )# 1397 18547 20876
+# with effect from transactions dated 17-Nov-2011.
+Treatment of EMI benefits / services availed by the cardholder Instant information 24X7, by just sending an SMS to 5676791
+once the account turns NPA :
+A day after the statement is generated post account Simply
+Balance Enquiry: Available Credit & Cash limit:
+classification as NPA, all EMI plans (excluding restructured plans) SMS
+BAL XXXX AVAIL XXXX
+available on the account shall be closed & the principal
+outstanding along with the outstanding interest accrued till the Hotlist Lost/Stolen Card: Last Payment Status:
+date of such EMI plans shall be debited to the Credit Card BLOCK XXXX PAYMENT XXXX
+Account & appear in the subsequent monthly statement. SBI Card
+Reward Point Summary: Subscribe to Estatement:
+shall be entitled to demand immediate repayment of such
+REWARD XXXX ESTMT XXXX
+consolidated outstanding amounts. As a part of the Credit Card
+Duplicate Statement:
+Account, this balance will attract all applicable charges (including
+finance charges at applicable interest rate) as outlined in the DSTMT XXXX Statement Period in MMYY
+MITC. XXXX = Last 4 Digits of the Card No.
+W.e.f. 15 Sep 2025, a revised ‘Cheque Processing Fee’ of Rs.
+200 will be applicable on outstanding payments made via Important Information on Disputed Transaction(s):
+Cheque. This revision is reflective of the increased operational
+•Kindly note that this temporary credit (T) has been rendered to
+cost associated with offline payment modes. Payments made
+you in the interim and though the amount is included in your
+through digital channels such as UPI, BBPS, NEFT, etc will
+available credit limit, you will not be able to spend the amount
+continue to be free of any additional charges. We encourage our
+while the dispute is still under investigation.
+cardholders to explore digital modes for hassle-free payments &
+•As we are dependent on feedback from external parties such as
+faster credits.
+acquiring bank, closure of such disputes may take up to a
+maximum of 120 days from date of initiation of investigation.
+Important Notes
+•Post completion of the investigation, in case the dispute is
+not closed in cardholder’s favor, the temporary credit shall be
+•Description of Services :- Credit Card Services
+reversed and corresponding debit entry shall reflect on the
+•HSN Code : 997113
+card account. However, in case the dispute gets resolved in
+•Declaration : We hereby declare that the tax in relation to this
+favor of the cardholder, the temporary credit shall be
+statement is not payable under reverse charge mechanism
+regularized and replaced by a permanent credit. Reward Points
+•Name and the address of the supplier : SBI Cards and Payment
+for the disputed transaction will be debited in case the dispute is
+Services Limited (SBI Card) , DLF Cyber City, Tower C,
+closed in cardholders favor. Further any charges levied on the
+Block 2, Building 3 DLF Infinity Towers,12th Floor, Gurugram,
+disputed transaction during the period of investigation will be
+HR - 122002
+reversed,however same will be billed in the subsequent card
+statement, incase the dispute is not closed in cardholders favor.
+Log onto sbicard.com to view the “Most Important Terms & •All transaction disputes are resolved as per the Network
+Conditions” & updated information on all ongoing offers. (VISA, MasterCard, Rupay, Amex) Guidelines. You will receive
+continuous updates on status of the dispute.
+SBI Card (SBICPSL) is a Corporate Agent of Royal Sundaram
+General Insurance Co. Limited, SBI General Insurance The interest amount chargeable in the 1st EMI will be calculated
+Company Limited and SBI Life Insurance Company Limited for the period between Plan Open Date (Encash, Encash Inline, BT
+Vide IRDAI Registration Code CA0075. Insurance is the on EMI & Flexipay)/Booking Confirmation Date (Merchant EMI)
+subject matter of solicitation. and the payment due date (PDD), as per the credit card statement
+cycle. From 2nd EMI onwards, interest will be levied for a 30-day
+period, from one PDD to the next PDD. Hence, the 1st EMI amount
+may be different from subsequent EMIs.
+SAFETY FIRST
+•SBI Card has now introduced OTP for 3D secure authentication of all Online Credit Card transactions
+•Please ensure your current mobile no. is registered with us
+•Please do not share this 6 digits OTP with anyone. SBI Card never asks for such information
+IMPORTANT INFORMATION
+. . . . .
+Important Terms & Conditions Charges & Cardholder Agreement Privacy Policy Reach Us Payment Options
+CKYC
+CKYC (Central Know Your Customer) is a centralized database of KYC records of customers taking financial services from Banks,
+NBFCs etc. CKYC Identifier is a unique number generated for an individual on completing KYC formalities at the time of account
+opening/updation.
+Transactions that remain unbilled on the statement date will reflect in the next cycle. You can check transaction status at
+https://sbicard.com , Mobile App or https://ila.sbicard.com/.
+W.e.f. 1st Nov’25, the following charges will be levied on the below mentioned transactions. For more details, please refer the Most
+Important Terms and Conditions (MITC) on www.sbicard.com.
+• Fee of 1% of the transaction amount applicable on Education Payments made through third-party apps. However, payments made
+directly to colleges or schools via their websites or POS machines will not attract any fee.
+• Fee of 1% of the transaction amount applicable on every wallet load transaction exceeding Rs.1000.
+•Declaration : I/We hereby declare that though our aggregate turnover in any preceding financial year from 2017-18 onwards is more
+than the aggregate turnover notified under sub-rule (4) of rule 48, we are not required to prepare an invoice in terms of the provisions
+of the said sub-rule.
+Version 1.1 / OCT, 2025
+For SBI Cards and Payment Services Limited (SBI Card).
+Authorized Signatory
+
+========================================
+FOLDER: Regalia
+FILE: 26.1.pdf
+PWD: None
+========================================
+--- PAGE 0 ---
+DUPLICATE Regalia Gold Credit Card Statement
+HSN Code: 997113 HDFC Bank Credit Cards GSTIN: 33AAACH2702H2Z6
+MANAV MEHTA Credit Card No. 485498XXXXXX3814
+Alternate Account Number 0001010380003003912
+B520 PARIMALA SUNRIDGE VARTHUR ROAD
+SIDDAPURA Statement Date 22 Jan, 2026
+WHITEFIELD D-MART
+BENGALURU 560066 KAR Billing Period 23 Dec, 2025 - 22 Jan, 2026
+Email : TMANAVMEHTA@GMAIL.COM
+To update personal details : Change of Address: click here | Change of email-id: click here | Change of Mobile number: click here
+To update any other personal details, please write a letter to : The Manager, HDFC Bank Cards Division, Door No 94 SP, Estate Bus Stand, Wavin Main Road, Mogappair West, Chennai - 600058
+PAYMENTS/CREDITS PURCHASES/DEBIT
+PREVIOUS STATEMENT DUES FINANCE CHARGES TOTAL AMOUNT DUE
+RECEIVED (Current Billing Cycle)
+_ C0.00
+C8,670.40 C8,672.00 + C2.00 + C0.00 =
+TOTAL CREDIT LIMIT
+(Including Cash) AVAILABLE CREDIT LIMIT AVAILABLE CASH LIMIT MINIMUM DUE DUE DATE
+C0.00 Nil
+C5,00,000 C5,00,000 C2,00,000
+Past Dues OVER LIMIT 3 MONTHS + 2 MONTHS 1 MONTH CURRENT DUES MINIMUM DUES
+(if any) C0.00 C0.00 C0.00 C0.00 C0.00 C0.00
+Benefits on your card
+IMPORTANT INFORMATION
+1. WEF NOVEMBER 1ST 2025,THE VALUE FOR CASHBACK REDEMPTION AGAINST THE STATEMENT BALANCE WILL BE UP TO 20 PAISE PER
+POINT.
+2. BANK WILL REPORT YOU AS DEFAULTER TO CREDIT AGENCIES IF YOU MISS PAYMENT FOR MINIMUM AMOUNT BY 3 DAYS FROM THE
+DUE DATE
+Reward Points Opening Balance Feature + Bonus Reward Disbursed Adjusted/Lapsed
+12,724 Points Earned
+12,724 0 0 0
+REDEEM REWARDS POINTS EXPIRING IN 30 DAYS 0 IN 60 DAYS 0
+* All contents of the statement will be deemed to be correct and accepted by you, unless you inform us of any discrepancies within 30 days from the date of this statement.
+* The available credit limit showed herein takes into account charges incurred but not billed.
+Your Card Control Setting As on : 22 Jan, 2026
+Domestic Transaction International Transaction
+Online POS Tap & Pay Online POS Tap & Pay MODIFY ON MyCards
+ENABLED ENABLED ENABLED DISABLED DISABLED DISABLED Card Control Set Pin
+Purchase Indicator / Insights (PI)
+l RESTAURANT l l l l
+100%
+Domestic Transactions
+DATE & TIME TRANSACTION DESCRIPTION REWARDS AMOUNT PI
+MANAV MEHTA
+BPPY CC PAYMENT AS0160022006490ra7W (Ref#
+02/01/2026| 20:06 + C 8,670.00 l
+ST260040083000010659656)
+KASHISH MEHTA
+02/01/2026| 20:06 Airport LoungeBangalore C 2.00 l
+02/01/2026| 00:00 Airport LoungeBangalore + C 2.00 l
+Page 1 of 2
+--- PAGE 1 ---
+DUPLICATE Regalia Gold Credit Card Statement HSN Code: 997113
+HDFC Bank Credit Cards GSTIN: 33AAACH2702H2Z6
+Offers on your card
+Important Information
+l The "Available Credit Limit" shown in this statement takes into account charges incurred but not due. Please ensure that at least the "Minimum Amount Due" reaches us by the "Due Date".
+l Maintain a healthy credit status: Pay atleast minimum amount by the due date, or within 3 days after, to avoid Defaulter status with Credit Information Companies.
+l If the minimum amount due or part amount less than the total amount due is paid, interest charges are applicable (including fresh purchases, if any) on an average daily reducing balance method.
+l For type and details of insurance on your card please refer https://www.hdfc.bank.in/credit-cards . Insurance provider: HDFC ERGO. Toll Free: +800 08250825/01204507250 (Chargeable) Email:
+bankclaims@hdfcergo.com.T&C
+l To Hotlist your credit card, login into Netbanking, please click here or call our phone banking numbers.
+l Making only the minimum payment every month would result in the repayment stretching over months/years with consequential compounded interest payment on your outstanding balance. The level
+of unpaid amount of the bill i.e., part payment beyond 'minimum amount due', at which the interest-free credit period benefits would not be available to cardholders.
+l When the card member receives communication from Bank regarding a refund from the merchant for a transaction incurred kindly call Phone-Banking @ 1800 1600 / 1860 2600 to issue DD or to obtain an
+update on the refund. Customers travelling overseas can reach out to +9122 61606160.
+l To know the Voluntary Codes as prescribed by the "The Banking Codes and Standards Board of India (BCSBI)", please click here
+l How to read GST entry in your Credit Card statement:
+GST Entry GST Invoice Number GST State
+Type Rate % Code
+SGST-VPS *********** - Rate 9.0 - 33**** SGST VPS************* 9.0 33
+“I/We hereby declare that though our aggregate turnover in any preceding financial year from 2017-18 onwards is more than the aggregate turnover notified under sub-rule (4) of rule 48, we are not required to
+prepare an invoice in terms of the provisions of the said sub-rule.”
+Useful Links
+Statement & Payment MITC (Most Important
+Payment Options Customer Rights Policy
+related information Terms and Conditions)
+Page 2 of 2
+
+========================================
+FOLDER: fi
+FILE: Federal Bank Savings Account Statement Aug 2023 to Mar 2026.pdf
+PWD: MANA2305
+========================================
+--- PAGE 0 ---
+AAccccoouunntt SSttaatteemmeenntt •• 1 August 2023 to 9 March 2026
+MMaannaavv MMeehhttaa
+S/O VIJAY KUMAR MEHTA 6-A GALI 7082833327 SAVINGS A/C NO IFSC
+NO -1, KARNAL (RURAL)(PART)(1) 55550133387405 FDRL0005555
+SUBHASH CALONY, Karnal, tmanavmehta@gmail.com
+Haryana, INDIA - 132001
+Opening Balance + Money In - Spent = Saved + Closing Balance
+on 1 Aug 2023 222 Transactions 994 Transactions 3 Transactions on 9 Mar 2026
+₹0 ₹22,23,492 ₹17,69,070 ₹4,50,000 ₹4,421
+DDaattee TTrraannssaaccttiioonn DDeettaaiillss AAmmoouunntt BBaallaannccee
+Day/Night Comment • Place • Payment Method
+19 Sep
+IFN/FBLEPIFIdPwt86T3yLrVXfdfnBUK 5555005107
+10,000.00 10,000.00
+0111
+IFN/B2CTue20230919124311Am6KG EPIFI TECHNO
+100.00 10,100.00
+LOGIES P
+UPIOUT/326220810469/v.mutturaju@ybl/Hlasses/0
+100.00 10,000.00
+000
+UPIOUT/326221260649/q992092045@ybl/Parking/
+20.00 9,980.00
+5611
+UPIOUT/462977366930/eatclub@icici/UPI/5811 156.00 23,495.01
+21 Sep
+IFN/FBLEPIFISBnYqmdRwSnHum3dDido 555500510
+5,000.00 14,980.00
+70111
+UPIOUT/326417660974/9731765777@paytm/Swim
+4,050.00 10,930.00
+min/0000
+5AM - 6PM 6PM - 5AM In Spent Saved
+CONTACT US 080-47485490 PAGE 1 OF 99
+--- PAGE 1 ---
+AAccccoouunntt NNoo.. 55550133387405
+AAccccoouunntt HHoollddeerr:: Manav Mehta 1 August 2023 to 9 March 2026
+DDaattee TTrraannssaaccttiioonn DDeettaaiillss AAmmoouunntt BBaallaannccee
+Day/Night Comment • Place • Payment Method
+21 Sep
+UPIOUT/463108469472/chandrushan734-1@okaxi
+866.00 21,945.51
+s//0000
+UPIOUT/463166363252/q547425777@ybl/UPI/544
+50.00 21,895.51
+1
+UPIOUT/426532068395/paytm-75110713@ptys/UP
+290.00 21,605.51
+I/5814
+UPIOUT/426549474794/9844929210-3@ybl/cab/0
+847.00 20,758.51
+000
+23 Sep
+SBINT:19-09-2023 to 22-09-2023[5555013338740
+3.00 10,933.00
+5]
+UPIOUT/326619235353/paytmqrt92ypqxohq@payt
+250.00 10,683.00
+m//7622
+UPI IN/326614499408/greenblood181@oksbi/UPI/0
+150.00 10,833.00
+000
+UPIOUT/326620419512/paytmqreywgg9e6ns@pay
+160.00 10,673.00
+tm//5812
+UPIOUT/326620641027/paytmqr281005050101rul1
+15.00 10,658.00
+8/5451
+UPIOUT/426776220916/paytmqr2810050501011t8
+244.00 19,892.26
+2v/5541
+26 Sep
+UPIOUT/326919669736/mongiavishesh1999@oksbi
+1,000.00 9,658.00
+//0000
+IFN/FBLEPIFI91tfpDyZvjXMyC7o7tSE 55550051070
+5,000.00 14,658.00
+111
+IFN/FBLEPIFIcQwL7dVXtbsrw58XCyXd 5555005107
+5,000.00 19,658.00
+0111
+5AM - 6PM 6PM - 5AM In Spent Saved
+CONTACT US 080-47485490 PAGE 2 OF 99
+
+========================================
+FOLDER: onecard
+FILE: 418212_13799358_11_2025.pdf
+PWD: None
+========================================
+--- PAGE 0 ---
+SIB One Credit Card Statement (22 Oct 2025 - 21 Nov 2025)
+SUMMARY STATEMENT ILLUSTRATION (Rupees)
+0.00
+Full Name Opening Balance
+(as on 22 Oct 2025)
+Manav Mehta
+1,613.23
+Spends +
+(in Nov)
+One Credit Card Number
+4182-12XX-XXXX-8537 Interest Charges + 0.00
+(including taxes)
+Statement Date Fees & Charges + 0.00
+(including taxes)
+22 Nov 2025
+0.00
+Repayments & Refunds -
+Payment Due Date
+09 Dec 2025 0.00
+New EMI -
+Total Amount Due 0.00
+Paid via points -
+1,613.23
+Minimum Amount Due
+100.00 Total Amount Due 1,613.23
+=
+If the Total Amount Due is not paid by the Payment Due Date,
+interest will be charged on the unpaid amount.
+Minimum Amount Due 100.00
+TRANSACTION HISTORY
+Transaction Reward
+Date Merchant Name Amount (Rs.)
+Type Points
+06 Nov Apollo Pharmacy Health & Wellness TOKEN_ECOM 32.26 1,613.23
+IMPORTANT INFORMATION
+In case you pay only the Minimum Amount Due or any amount lesser than Total Amount Due, interest will be
+charged on a daily basis on the unpaid amount. Any fresh purchases made by you will be added to the previous
+outstanding balance, on which interest will be applicable. Always try to pay the total amount due to avoid interest
+--- PAGE 1 ---
+and late payment fees. Making only the minimum payment every month would result in the repayment
+stretching over months/years with consequential compounded interest payment on your outstanding
+balance
+To improve the functionality and stability of the Indian financial system, the Government of India and Reserve
+Bank of India (RBI) asked all banks and financial institutions to share consumer data with Credit Information
+Companies (CICs). Based on this data, these companies, or credit bureaus, generate a credit score and a credit
+report for each borrower, which is shared with banks and financial institutions as well as the borrower.
+In case your SIB One Credit Card is lost, stolen, misplaced, or if the credit card PIN has been compromised,
+report this immediately from the OneCard App or via phone on 1800-210-9111 or email us on help@getonecard.
+app .
+If your One Credit Card is misplaced, you can lock the card temporarily from the OneCard App.
+If you are unable to make payments for some reason, please email us on help@getonecard.app or call on 1800-
+210-9111 so our Customer Experience Team can assist in resolving the issue.
+Grievance Contact
+Email Id Postal Address
+redressal officer Number
+0484- pno@sib. Administrative Building II, Rajagiri Road, Rajagiri Valley,Near Infopark
+Level 1 Mr Anto George
+3939392 co.in Expressway, Kakkanad Ernakulam - 682039, Kerala
+Sample Illustration of Interest Calculations (dues not paid in full)
+The interest rate on unpaid dues is charged at 45% per annum, or 3.75% per month.
+Purchase: Rs.10,000 on January 15, 2021
+Statement Date: February 01, 2021
+Total Amount Due: Rs.10,000
+Payment Due Date: February 18, 2021
+Payment Done: Rs.500 on February 10, 2021
+No other transactions in February.
+The interest will be charged basis of below formula :
+((Number of days X Entire outstanding amount X (Interest rate per month x 12 months)) / (Number of days in a
+year).
+Balance (Rs) Period No. Of Days Calculation Interest (Rs)
+Rs.10,000 15-31 Jan 17 (17 x 10,0000 x (3.75/100 x 12))/365 209.59
